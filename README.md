@@ -102,11 +102,15 @@ flowchart LR
 
 ---
 
-## 🧭 Cómo leer los apuntes
+## 🤖 Declaración de uso de IA
 
-- 🔖 Cada archivo trae **objetivos**, **conocimientos previos**, desarrollo con tablas y diagramas, **resumen** y **autoevaluación** con respuestas desplegables.
-- 🧪 Las fórmulas están escritas en **LaTeX** (`$...$`), que GitHub muestra directamente.
+En cumplimiento con las buenas prácticas de integridad académica, se deja constancia de que la información contenida en este repositorio proviene principalmente de **mis apuntes personales**, complementados con referencias específicas de las diapositivas de la asignatura (limitadas únicamente a los conceptos explicados en clase y no a la totalidad del material presentado).
 
+Asimismo, se emplearon herramientas de Inteligencia Artificial generativa como apoyo en:
+
+* **📐 Estructuración y formato:** Organización de contenidos en Markdown, sintaxis de ecuaciones en LaTeX y generación de diagramas en Mermaid.
+
+> **Nota de revisión:** Todo el contenido generado o estructurado con asistencia de IA fue exhaustivamente revisado, validado y analizado por mí para garantizar su precisión y fidelidad con lo visto en clase.
 
 ---
 
