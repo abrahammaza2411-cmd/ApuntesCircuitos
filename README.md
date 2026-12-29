@@ -43,8 +43,8 @@ Cada unidad asume lo visto en las anteriores, por lo que conviene recorrerlas **
 
 ```mermaid
 flowchart LR
-    U1["<b>Unidad 1</b><br/>Semanas 1 a 4<br/>Lógica Combinacional<br/>(Diseño Clásico)"] --> U2["<b>Unidad 2</b><br/>Semanas 5 a 8<br/>Lógica Secuencial<br/>(Diseño Clásico)"]
-    U2 --> U3["<b>Unidad 3</b><br/>Semanas 9 a 12<br/>Circuitos Digitales<br/>(Diseño Moderno)"]
+    U1["<b>Unidad 1</b><br/>Semanas 1 a 4<br/>Lógica Combinacional<br/>(Diseño Clásico)"] --> U2["<b>Unidad 2</b><br/>Semanas 5 a 9<br/>Lógica Secuencial<br/>(Diseño Clásico)"]
+    U2 --> U3["<b>Unidad 3</b><br/>Semanas 10 a 12<br/>Circuitos Digitales<br/>(Diseño Moderno)"]
 ```
 
 ---
@@ -83,7 +83,7 @@ flowchart LR
 ├── unidad2.md         ← Análisis de la Lógica Secuencial con Diseño Clásico (Semanas 5 a 8)
 │   ├── semana5.md     ← Encaminamiento y visualización de datos
 │   ├── semana6.md     ← (Por completar)
-│   ├── semana7.md     ← (Por completar)
+│   ├── semana7.md     ← El Circuito que Recuerda
 │   └── semana8.md     ← (Por completar)
 └── unidad3.md         ← Implementación de Circuitos Digitales con Técnicas de Diseño Moderno (Semanas 9 a 12)
     ├── semana9.md     ← (Por completar)
