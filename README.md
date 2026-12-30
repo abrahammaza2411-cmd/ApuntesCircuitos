@@ -54,8 +54,8 @@ flowchart LR
 | Unidad | Semanas | Tema principal | Estado | Acceso |
 |:---:|:---:|---|:---:|:---:|
 | **Unidad 1** | 1 – 4 | Análisis de Lógica Combinacional con Diseño Clásico | ✅ Completa | [📂 Abrir Unidad 1](unidad1.md) |
-| **Unidad 2** | 5 – 8 | Análisis de la Lógica Secuencial con Diseño Clásico | 🚧 En progreso | [📂 Abrir Unidad 2](unidad2.md) |
-| **Unidad 3** | 9 – 12 | Implementación de Circuitos Digitales con Técnicas de Diseño Moderno | ⏳ Pendiente | [📂 Abrir Unidad 3](unidad3.md) |
+| **Unidad 2** | 5 – 9 | Análisis de la Lógica Secuencial con Diseño Clásico | 🚧 En progreso | [📂 Abrir Unidad 2](unidad2.md) |
+| **Unidad 3** | 10 – 12 | Implementación de Circuitos Digitales con Técnicas de Diseño Moderno | ⏳ Pendiente | [📂 Abrir Unidad 3](unidad3.md) |
 
 ---
 
@@ -80,13 +80,13 @@ flowchart LR
 │   ├── semana2.md     ← Álgebra de Boole y formas canónicas
 │   ├── semana3.md     ← Mapas de Karnaugh y compuertas universales
 │   └── semana4.md     ← Diseño combinacional y bloques aritméticos
-├── unidad2.md         ← Análisis de la Lógica Secuencial con Diseño Clásico (Semanas 5 a 8)
+├── unidad2.md         ← Análisis de la Lógica Secuencial con Diseño Clásico (Semanas 5 a 9)
 │   ├── semana5.md     ← Encaminamiento y visualización de datos
 │   ├── semana6.md     ← (Por completar)
 │   ├── semana7.md     ← El Circuito que Recuerda
-│   └── semana8.md     ← (Por completar)
-└── unidad3.md         ← Implementación de Circuitos Digitales con Técnicas de Diseño Moderno (Semanas 9 a 12)
-    ├── semana9.md     ← (Por completar)
+│   ├── semana8.md     ← El Circuito que Espera su Momento
+│   └── semana9.md     ← El Circuito que Sigue un Plan
+└── unidad3.md         ← Implementación de Circuitos Digitales con Técnicas de Diseño Moderno (Semanas 10 a 12)
     ├── semana10.md    ← (Por completar)
     ├── semana11.md    ← (Por completar)
     └── semana12.md    ← (Por completar)
